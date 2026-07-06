@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi there, I'm Aryan Chauhan 👋
 
-<!--
-**07rnc/07rnc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a B.Tech student at Guru Gobind Singh Indraprastha University (GGSIPU) with a passion for Artificial Intelligence, Machine Learning, Robotics, and Software Development.
 
-Here are some ideas to get you started:
+Currently, I lead **bits&bytes Noida**, where I work on organizing hackathons, technical events, and initiatives that help students learn by building.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Interests
+- Artificial Intelligence & Machine Learning
+- Robotics & Embedded Systems
+- Computer Vision
+- Open Source
+- Full Stack Development
+
+## 🌱 Currently Learning
+- Deep Learning
+- Data Structures & Algorithms
+- Computer Vision
+- System Design
+- Git & GitHub
+
+## 💻 Tech Stack
+- Python
+- C
+- C++
+- Java 
+- HTML, CSS, JavaScript
+- Git
+
+## 📫 Connect with Me
+- LinkedIn: www.linkedin.com/in/aryanchauhan22
+
+> *"Always building, always learning."*
